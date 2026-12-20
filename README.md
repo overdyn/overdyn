@@ -38,10 +38,10 @@
 
 ## Стек
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=java,kotlin,gradle,maven,git,github,idea&theme=dark" alt="stack">
+</p>
 
-![Статистика](https://github-readme-stats.vercel.app/api?username=overdyn&show_icons=true&theme=tokyonight&hide_border=true)
+**Платформы:** Paper · Folia · Velocity · BungeeCord · Bukkit 1.8 — 1.21
+
+<a href="https://overdyn.github.io"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=overdyn&layout=compact&theme=tokyonight&hide_border=true" alt="languages"></a>
