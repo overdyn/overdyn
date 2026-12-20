@@ -5,6 +5,7 @@
 **Разработчик плагинов для Minecraft** · Java · Kotlin · Paper · Folia · Velocity
 
 [![Сайт](https://img.shields.io/badge/Портфолио-overdyn.github.io-5865F2?style=for-the-badge)](https://overdyn.github.io)
+[![Telegram](https://img.shields.io/badge/Telegram-@OverdynMC-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/OverdynMC)
 [![Discord](https://img.shields.io/badge/Discord-написать-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/rSxZAVW7uC)
 [![pnFolder](https://img.shields.io/badge/pnFolder-организация-2ea44f?style=for-the-badge&logo=github)](https://github.com/pnFolder)
 
